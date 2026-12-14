@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lola Oma Babushka</title>
-<meta name="claude:search" content="One page welcome site for a dinner popup called Lola Oma Babushka, a supper club serving modern takes on Filipino, German and Russian staples and classic techniques. Visitors read the story, see a sample menu, and tap Book to open a sign-up pop-up for the next dinner. Dark rustic look: black ground, candlelit wooden table illustration, a formal script paired with bold condensed capitals, and heavy links, built mobile first. Also a landing page, supper club website or restaurant popup homepage.">
+<meta name="claude:search" content="One page welcome site for a dinner popup called Lola Oma Babushka, a supper club serving modern takes on Filipino, German and Russian staples and classic techniques. Visitors read the story, see a sample menu, and tap Book to open a sign-up pop-up for the next dinner. Dark rustic look: black ground, candlelit dinner table photo, a formal script paired with bold condensed capitals, and heavy links, built mobile first. Also a landing page, supper club website or restaurant popup homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Imperial+Script&family=Archivo:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -39,7 +39,10 @@ nav a.nl:hover{border-color:var(--ember)}
 nav .btn{min-height:44px;padding:0 16px}
 
 .hero{position:relative;min-height:min(92svh,900px);display:grid;place-items:center;overflow:hidden;isolation:isolate}
-.hero svg.scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;z-index:-2}
+.hero .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,11,10,.7) 0,rgba(13,11,10,.25) 22%,rgba(13,11,10,.25) 70%,rgba(13,11,10,.92) 100%)}
+.credit{position:absolute;right:max(5vw,18px);bottom:52px;font-size:12px;color:rgba(239,231,218,.6)}
+.credit a{color:inherit}
 .hero .corner{position:absolute;top:18px;left:max(5vw,18px);right:max(5vw,18px);display:flex;justify-content:space-between;gap:12px}
 .hero .foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;padding:0 18px}
 .plaque{background:var(--ink);color:#0d0b0a;padding:14px 18px 12px;text-align:center;margin:0 18px;box-shadow:0 18px 40px rgba(0,0,0,.55)}
@@ -133,75 +136,14 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 </div></nav>
 
 <header class="hero" id="top">
-<svg class="scene" viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs>
-<linearGradient id="pl" x1="0" x2="1"><stop offset="0" stop-color="#3a271b"/><stop offset=".5" stop-color="#4a3223"/><stop offset="1" stop-color="#34231a"/></linearGradient>
-<radialGradient id="glow" cx=".2" cy=".72" r=".55"><stop offset="0" stop-color="#ffb661" stop-opacity=".45"/><stop offset=".45" stop-color="#c8662a" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
-<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b0a" stop-opacity=".75"/><stop offset=".2" stop-color="#0d0b0a" stop-opacity="0"/><stop offset=".8" stop-color="#0d0b0a" stop-opacity="0"/><stop offset="1" stop-color="#0d0b0a" stop-opacity=".9"/></linearGradient>
-<radialGradient id="rice" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#b8692c"/><stop offset="1" stop-color="#5a2c12"/></radialGradient>
-<radialGradient id="cof" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#6a3e22"/><stop offset="1" stop-color="#1e110a"/></radialGradient>
-<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ece4d6"/><stop offset="1" stop-color="#b9ae9c"/></linearGradient>
-</defs>
-<rect width="800" height="900" fill="#1a110c"/>
-<g fill="url(#pl)">
-<rect x="0" width="158" height="900"/><rect x="162" width="158" height="900"/><rect x="324" width="156" height="900"/><rect x="484" width="156" height="900"/><rect x="644" width="156" height="900"/>
-</g>
-<g fill="none" stroke="#1e140e" stroke-width="2" opacity=".55">
-<path d="M40 0 C60 200 20 420 50 900 M110 0 C90 260 130 520 100 900 M220 0 C240 300 200 600 230 900 M280 0 C270 240 300 640 270 900 M380 0 C400 260 360 560 390 900 M440 0 C430 300 460 600 440 900 M540 0 C560 200 520 520 550 900 M600 0 C590 340 620 600 600 900 M700 0 C720 260 680 600 710 900 M760 0 C750 300 780 640 760 900"/>
-</g>
-<g fill="#1e140e" opacity=".6"><ellipse cx="96" cy="210" rx="7" ry="12"/><ellipse cx="560" cy="120" rx="6" ry="10"/><ellipse cx="410" cy="820" rx="8" ry="13"/></g>
-
-<!-- adobo pan -->
-<ellipse cx="262" cy="318" rx="160" ry="152" fill="#000" opacity=".45"/>
-<rect x="60" y="290" width="44" height="24" rx="12" fill="#151515"/><rect x="396" y="290" width="44" height="24" rx="12" fill="#151515"/>
-<circle cx="250" cy="302" r="150" fill="#22222a"/>
-<circle cx="250" cy="302" r="134" fill="url(#rice)"/>
-<g fill="#9e1c2e"><rect x="180" y="250" width="74" height="13" rx="6" transform="rotate(-24 217 256)"/><rect x="270" y="346" width="78" height="13" rx="6" transform="rotate(18 309 352)"/><rect x="170" y="346" width="62" height="13" rx="6" transform="rotate(50 201 352)"/></g>
-<g fill="#d97a58" stroke="#9c4128" stroke-width="3"><path d="M216 292 q32 -42 64 0 q-12 -10 -32 -6 q-22 4 -32 6z"/><path d="M226 380 q24 -36 56 -4 q-12 -8 -30 -4 q-16 2 -26 8z"/><path d="M300 290 q32 -28 56 10 q-12 -8 -30 -6 q-16 2 -26 -4z"/><path d="M140 292 q26 -32 56 -2 q-10 -6 -28 -4 q-16 2 -28 6z"/></g>
-<g fill="#4c7a32"><circle cx="206" cy="324" r="6"/><circle cx="286" cy="272" r="6"/><circle cx="258" cy="344" r="6"/><circle cx="170" cy="258" r="6"/><circle cx="326" cy="356" r="6"/></g>
-<path d="M310 386 l46 -16 a32 32 0 0 1 -22 46z" fill="#7fae3a" stroke="#4f7a1e" stroke-width="3"/>
-
-<!-- oma cake -->
-<ellipse cx="618" cy="220" rx="98" ry="96" fill="#000" opacity=".45"/>
-<circle cx="606" cy="208" r="96" fill="url(#plate)"/>
-<circle cx="606" cy="208" r="76" fill="none" stroke="#8a7d6a" stroke-width="2"/>
-<path d="M556 250 L640 154 Q670 190 662 242 Z" fill="#d4a15a"/>
-<path d="M556 250 L662 242 L660 258 L558 266 Z" fill="#a86f30"/>
-<g fill="#ecd7a6"><circle cx="610" cy="210" r="7"/><circle cx="628" cy="190" r="6"/><circle cx="640" cy="222" r="7"/><circle cx="592" cy="234" r="6"/><circle cx="616" cy="236" r="5"/></g>
-<ellipse cx="672" cy="446" rx="64" ry="62" fill="#000" opacity=".45"/>
-<circle cx="662" cy="436" r="62" fill="url(#plate)"/>
-<circle cx="662" cy="436" r="42" fill="#efe7da" stroke="#1a1a1a" stroke-width="4"/>
-<circle cx="662" cy="436" r="32" fill="url(#cof)"/>
-<rect x="694" y="396" width="34" height="18" rx="9" fill="#efe7da" transform="rotate(-30 711 405)"/>
-
-<!-- babushka pelmeni -->
-<ellipse cx="530" cy="700" rx="126" ry="122" fill="#000" opacity=".45"/>
-<circle cx="518" cy="688" r="120" fill="url(#plate)"/>
-<circle cx="518" cy="688" r="104" fill="none" stroke="#8a7d6a" stroke-width="2"/>
-<g stroke="#a8946c" stroke-width="2.5" fill="#efe2c6">
-<path d="M456 670 a27 23 0 0 1 54 0z"/><path d="M520 652 a27 23 0 0 1 54 0z"/><path d="M478 726 a27 23 0 0 1 54 0z"/><path d="M532 708 a27 23 0 0 1 54 0z" transform="rotate(20 559 708)"/><path d="M450 712 a25 21 0 0 1 50 0z" transform="rotate(-25 475 712)"/>
-</g>
-<path d="M512 682 q18 -18 34 2 q10 16 -10 22 q-22 4 -24 -24z" fill="#f4efe6"/>
-<g stroke="#4f7d34" stroke-width="3" stroke-linecap="round" fill="none"><path d="M476 752 l14 -12 m-6 6 l2 -10"/><path d="M560 740 l12 -14 m-6 7 l0 -10"/></g>
-
-<!-- glasses and candle -->
-<circle cx="120" cy="540" r="34" fill="none" stroke="#efe7da" stroke-opacity=".35" stroke-width="3"/>
-<circle cx="120" cy="540" r="24" fill="#5c1020" opacity=".7"/>
-<circle cx="380" cy="560" r="30" fill="none" stroke="#efe7da" stroke-opacity=".3" stroke-width="3"/>
-<ellipse cx="172" cy="700" rx="40" ry="38" fill="#000" opacity=".45"/>
-<circle cx="164" cy="692" r="36" fill="#8a6a3a"/><circle cx="164" cy="692" r="28" fill="#b38c4e"/>
-<circle cx="164" cy="692" r="18" fill="#efe2c6"/>
-<circle cx="164" cy="692" r="5" fill="#ffd27a"/>
-<rect width="800" height="900" fill="url(#glow)"/>
-<rect width="800" height="900" fill="url(#vig)"/>
-<rect width="800" height="900" fill="url(#fade)"/>
-</svg>
+<img class="scene" src="hero.jpg" alt="Candlelit dinner table set with shared dishes, flowers and tall candles" width="1400" height="2100" fetchpriority="high">
+<div class="shade"></div>
 <div class="corner mono"><span>Old recipes</span><span>New technique</span></div>
 <div class="plaque">
 <h1><span class="scr">Lola Oma</span><span class="b">Babushka</span></h1>
 <p>Dinner popup</p>
 </div>
+<div class="credit"><a href="https://unsplash.com/photos/PyL-lApI1F8">Photo: Mounish Raja on Unsplash</a></div>
 <div class="foot mono">· Filipino · German · Russian · Melbourne ·</div>
 </header>
 
