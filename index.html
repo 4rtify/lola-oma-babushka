@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Imperial+Script&family=Archivo:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0d0b0a;--bg2:#171310;--ink:#efe7da;--soft:#b3a796;--ember:#e0662c;--line:#3a2f27;--wood:#2a1c14}
+:root{color-scheme:dark;--bg:#000;--bg2:#171310;--ink:#efe7da;--soft:#b3a796;--ember:#e0662c;--line:#3a2f27;--wood:#2a1c14}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:60px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -29,7 +29,7 @@ a.link{font-weight:800;text-transform:uppercase;text-decoration:none;border-bott
 a.link:hover{color:var(--ember)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
 
-nav{position:sticky;top:0;z-index:5;background:rgba(13,11,10,.94);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.94);border-bottom:1px solid var(--line)}
 nav.top{position:fixed;left:0;right:0;transform:translateY(-100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
 nav.top.on{transform:none;visibility:visible;transition:transform .3s ease}
 @media(prefers-reduced-motion:reduce){nav.top,nav.top.on{transition:none}}
@@ -134,6 +134,10 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 @keyframes pxp{from{transform:translate3d(0,0,0);opacity:1}to{transform:translate3d(0,15svh,0);opacity:0}}
 }}
 @media(min-width:1000px){.hero{min-height:min(100svh,900px)}}
+@media(prefers-reduced-motion:no-preference){
+.fx .fi{opacity:0;transform:translate3d(0,18px,0);transition:opacity .45s ease-out,transform .45s ease-out}
+.fx .fi.in{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
@@ -243,6 +247,15 @@ addEventListener('resize',()=>{if(innerWidth!==W){W=innerWidth;H=h.offsetHeight;
 const nb=document.getElementById('top-bar'),hh=document.querySelector('.hero');
 const tb=()=>nb.classList.toggle('on',window.scrollY>hh.offsetHeight*.35);
 addEventListener('scroll',tb,{passive:true});addEventListener('resize',tb);tb();
+}
+{
+if('IntersectionObserver' in window){
+const els=document.querySelectorAll('.intro .big, #story > .wrap:first-child > div, section h2, .gran, .course, section .note, footer .wrap > *');
+els.forEach(e=>e.classList.add('fi'));
+document.documentElement.classList.add('fx');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+els.forEach(e=>io.observe(e));
+}
 }
 </script>
 </body>
