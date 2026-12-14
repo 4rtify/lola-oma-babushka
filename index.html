@@ -30,6 +30,9 @@ a.link:hover{color:var(--ember)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
 
 nav{position:sticky;top:0;z-index:5;background:rgba(13,11,10,.94);border-bottom:1px solid var(--line)}
+nav.top{position:fixed;left:0;right:0;transform:translateY(-100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+nav.top.on{transform:none;visibility:visible;transition:transform .3s ease}
+@media(prefers-reduced-motion:reduce){nav.top,nav.top.on{transition:none}}
 nav .wrap{display:flex;align-items:center;gap:12px 26px;padding:10px max(5vw,18px)}
 nav .logo{font:400 24px/1 "Bebas Neue",Impact,sans-serif;text-transform:uppercase;text-decoration:none;margin-right:auto;letter-spacing:.02em}
 nav a.nl{display:none;font-weight:800;font-size:15px;text-transform:uppercase;text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
@@ -126,7 +129,7 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 </style>
 </head>
 <body>
-<nav><div class="wrap">
+<nav class="top" id="top-bar"><div class="wrap">
 <a class="logo" href="#top"><span class="scr" style="font-size:1.25em">Lola Oma</span> <span style="color:var(--ember)">Babushka</span></a>
 <a class="nl" href="#story">Story</a>
 <a class="nl" href="#menu">Menu</a>
@@ -224,6 +227,11 @@ pl.style.transform='translate3d(0,'+(y*.18).toFixed(1)+'px,0)';pl.style.opacity=
 addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(go)}},{passive:true});
 addEventListener('resize',go);go();
 }else{im.style.transform='translate3d(0,-10%,0)'}
+}
+{
+const nb=document.getElementById('top-bar'),hh=document.querySelector('.hero');
+const tb=()=>nb.classList.toggle('on',window.scrollY>hh.offsetHeight*.35);
+addEventListener('scroll',tb,{passive:true});addEventListener('resize',tb);tb();
 }
 </script>
 </body>
