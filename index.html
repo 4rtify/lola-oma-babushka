@@ -284,7 +284,7 @@ document.getElementById('grab').textContent=P[i]+' →';
 }
 {
 const q=document.querySelector('.cue');
-const t=setTimeout(()=>{if(scrollY<40)q.classList.add('on')},800);
+const t=setTimeout(()=>{if(scrollY<40)q.classList.add('on')},1500);
 addEventListener('scroll',()=>{if(scrollY>40){clearTimeout(t);q.classList.remove('on')}},{passive:true});
 }
 </script>
