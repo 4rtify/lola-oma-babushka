@@ -268,7 +268,7 @@ els.forEach(e=>io.observe(e));
 }
 {
 const pl=document.querySelector('.plaque'),b=document.getElementById('bab');
-const put=()=>{pl.style.top='0px';pl.style.top=(pl.offsetHeight/2-b.offsetTop-b.offsetHeight/2).toFixed(1)+'px'};
+const put=()=>{pl.style.top='0px';pl.style.top=(pl.offsetHeight/2-b.offsetTop-b.offsetHeight/2-pl.parentNode.offsetHeight*.07).toFixed(1)+'px'};
 put();addEventListener('resize',put);document.fonts&&document.fonts.ready.then(put);
 }
 </script>
