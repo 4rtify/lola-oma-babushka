@@ -45,8 +45,7 @@ nav .btn{min-height:44px;padding:0 16px}
 .hero .scene{position:absolute;left:0;top:0;width:100%;height:calc(100% + 45vh);height:calc(100% + var(--ih,100vh)*.45);-webkit-mask:linear-gradient(#000 48%,transparent 96%);mask:linear-gradient(#000 48%,transparent 96%);will-change:transform;object-fit:cover;object-position:50% 55%;z-index:-2}
 .hero .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.7) 0,rgba(0,0,0,.25) 18%,rgba(0,0,0,.2) 60%,rgba(0,0,0,0) 100%)}
 .hero .corner{position:absolute;top:44px;top:calc(44px + env(safe-area-inset-top,0px));font-size:13.5px;left:max(5vw,18px);right:max(5vw,18px);display:flex;justify-content:space-between;gap:12px}
-.hero .foot{position:absolute;font-size:13.5px;bottom:52px;bottom:calc(100lvh - 100svh + 52px);left:max(5vw,18px);right:max(5vw,18px);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-.hero .foot div:last-child{text-align:right}
+.hero .foot{position:absolute;font-size:12.5px;bottom:52px;bottom:calc(100lvh - 100svh + 52px);left:0;right:0;text-align:center;padding:0 18px}
 .plaque{background:var(--ink);color:#0d0b0a;padding:14px 18px 12px;text-align:center;margin:0 18px;box-shadow:0 18px 40px rgba(0,0,0,.55)}
 .plaque h1{line-height:.9}
 .plaque h1 span{display:block}
@@ -142,8 +141,8 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 #story{position:relative;padding-top:max(80px,calc(100lvh - 100svh + 30px))}
 @media(min-width:1000px){#story{padding-top:clamp(48px,9vw,104px)}}
 .plaque{position:relative}
-.hero .foot span{display:block;white-space:nowrap;margin-top:4px}
-.plaque .when{position:absolute;left:0;right:0;top:calc(100% + 26px);font:700 15px/1.4 "Space Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--ember);text-shadow:0 1px 2px #000,0 0 14px rgba(0,0,0,.95),0 0 28px rgba(0,0,0,.8);margin:0}
+.hero .foot span{display:block;white-space:nowrap;margin-top:5px}
+.plaque .when{position:absolute;left:0;right:0;top:calc(100% + 22px);font:700 12.5px/1.4 "Space Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--ember);text-shadow:0 1px 2px #000,0 0 14px rgba(0,0,0,.95),0 0 28px rgba(0,0,0,.8);margin:0}
 </style>
 <script>{const r=document.documentElement;let w=0;const f=()=>{if(innerWidth===w)return;w=innerWidth;r.style.setProperty('--ih',Math.max(innerHeight,r.clientHeight)+'px')};f();addEventListener('resize',f)}</script>
 </head>
@@ -164,7 +163,7 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 <p>Dinner popup</p>
 <p class="when">Next dinner TBC</p>
 </div>
-<div class="foot mono"><div><span>Toorak</span><span>Melbourne</span></div><div><span>Filipino</span><span>German</span><span>Russian</span></div></div>
+<div class="foot mono"><span>Filipino · German · Russian</span><span>Toorak · Melbourne</span></div>
 </header>
 
 <section class="band intro" id="story"><div class="wrap">
