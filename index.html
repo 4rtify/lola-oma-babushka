@@ -245,7 +245,6 @@ addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(go)}},{passiv
 addEventListener('resize',()=>{if(innerWidth!==W){W=innerWidth;H=h.offsetHeight;go()}});go();
 }
 }
-}
 {
 const nb=document.getElementById('top-bar'),hh=document.querySelector('.hero');
 const tb=()=>nb.classList.toggle('on',window.scrollY>hh.offsetHeight*.35);
