@@ -272,7 +272,7 @@ const put=()=>{pl.style.top='0px';pl.style.top=(pl.offsetHeight/2-b.offsetTop-b.
 put();addEventListener('resize',put);document.fonts&&document.fonts.ready.then(put);
 }
 {
-const P=["Grandma's expecting you","Don't keep Lola waiting","Oma says eat"];
+const P=["Last one here washes up","Pull up a chair","Oma says eat","You look hungry. Sit.","Come hungry, leave full","There's a seat for you"];
 let last=-1;try{last=+localStorage.getItem('lob-cta')}catch(e){}
 let i=Math.floor(Math.random()*P.length);if(i===last)i=(i+1)%P.length;
 try{localStorage.setItem('lob-cta',i)}catch(e){}
